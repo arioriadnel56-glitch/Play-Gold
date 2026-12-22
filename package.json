@@ -1,0 +1,10 @@
+{
+  "name": "turbo-lagon",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/functions": "^4.0.7",
+    "pg": "^8.23.1"
+  }
+}
