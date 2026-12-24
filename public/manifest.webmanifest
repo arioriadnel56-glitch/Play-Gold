@@ -1,0 +1,38 @@
+{
+ "name": "Turbo Lagon",
+ "short_name": "Turbo Lagon",
+ "lang": "fr",
+ "description": "Course de hors-bords en 3D sur cinq mers, seul ou à plusieurs.",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#04111d",
+ "theme_color": "#04111d",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icones/192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icones/512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icones/masque-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
